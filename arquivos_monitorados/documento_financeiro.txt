@@ -1,0 +1,3 @@
+Resumo Financeiro Mensal - Arquivo Fictício de Laboratório
+Status: Original / Íntegro
+Finalidade: Validação de integridade via hash SHA-256 (FIM defensivo).
